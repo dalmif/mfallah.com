@@ -1,5 +1,5 @@
 ---
-title: 'A New Powerful Operating System for Mobile'
+title: 'A New Powerful Mobile Operating System'
 description: 'A very flexible, powerful, but safe mobile operating system'
 pubDate: 'Dec 19 2026'
 ---
